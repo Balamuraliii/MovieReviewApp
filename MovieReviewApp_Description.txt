@@ -1,0 +1,34 @@
+🎬 Movie Review App — Description
+
+The Movie Review App is a full-stack web application built using the MEAN stack (MongoDB, Express.js, Angular, Node.js).
+It allows users to add, view, edit, and delete movie reviews easily through an interactive and modern interface.
+
+The backend (Node.js + Express + MongoDB) manages all movie data securely and efficiently,
+while the frontend (Angular) provides a responsive, user-friendly interface with real-time updates and stylish design.
+
+When a user adds a review, a smooth progress bar animation appears, indicating the addition process,
+followed by a success message — ensuring a professional and engaging user experience.
+
+🔑 Key Features
+
+📝 Add, update, and delete movie reviews
+
+⭐ Rate movies on a 0–10 scale
+
+🎨 Responsive and clean Angular UI
+
+⚡ Animated progress bar during review submission
+
+💾 Backend powered by Node.js and MongoDB
+
+🔄 Real-time data update via RESTful API integration
+
+🧠 Tech Stack
+
+Frontend: Angular 19, HTML5, CSS3
+
+Backend: Node.js, Express.js
+
+Database: MongoDB (Mongoose ODM)
+
+Communication: REST API (JSON)
